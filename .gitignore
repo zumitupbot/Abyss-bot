@@ -1,9 +1,0 @@
-.env
-*.session
-*.session-journal
-downloads/
-state.json
-__pycache__/
-*.py[cod]
-.venv/
-venv/
